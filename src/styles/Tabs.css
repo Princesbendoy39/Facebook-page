@@ -1,0 +1,28 @@
+.fb-tabs {
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.fb-tab {
+  flex: 1;
+  padding: 12px 0;
+  font-weight: 600;
+  font-size: 15px;
+  color: #1c1e21; /* inactive dark */
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.fb-tab.active {
+  color: #1877f2; /* active blue */
+  border-bottom: 3px solid #1877f2;
+}
+
+.fb-tab:hover {
+  background: #f0f2f5;
+}

@@ -1,0 +1,8 @@
+.App {
+  width: 100%;         /* occupy whole screen width */
+  max-width: 600px;    /* limit kung dako ang screen (desktop) */
+  margin: auto;        /* center horizontally */
+  background: #fff;
+  min-height: 100vh;
+  border: 1px solid #ddd; /* optional, para makita murag phone outline */
+}

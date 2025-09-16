@@ -1,0 +1,113 @@
+.featured-section {
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Section Title (Details) */
+.section-title {
+  font-size: 18px;   /* bigger */
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #050505;
+}
+
+/* Profile · Digital creator */
+.profile-role {
+  font-size: 15px;   /* bigger */
+  color: #1c1e21;    /* darker gray */
+  margin-bottom: 10px;
+}
+
+/* Edit Public Details button */
+.edit-details {
+  background: #e7f3ff;    /* light blue */
+  color: #1877f2;         /* FB blue */
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  width: 100%;            /* full width like FB */
+  text-align: center;
+}
+.edit-details:hover {
+  background: #dbeafe;    /* slightly darker on hover */
+}
+
+/* Post Box */
+.post-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.post-profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.post-input {
+  flex: 1;
+  background: #f0f2f5;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  padding: 10px 14px;
+  border-radius: 20px;
+  color: #555;
+}
+
+.post-icon {
+  font-size: 20px;
+  color: #65676b;
+  cursor: pointer;
+}
+
+/* Post Options */
+.post-options {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 8px;
+  border-top: 1px solid #ddd;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #65676b;
+  cursor: pointer;
+  flex: 1;
+  justify-content: center;
+  padding: 6px 0;
+}
+
+.option-icon {
+  font-size: 20px;
+}
+
+/* FB colors */
+.option-icon.photo {
+  color: #45bd62; /* green */
+}
+.option-icon.reels {
+  color: #f5533d; /* orange/red */
+}
+.option-icon.life-event {
+  color: #9360f7; /* purple */
+}
+
+.option:hover {
+  background: #f0f2f5;
+  border-radius: 6px;
+}

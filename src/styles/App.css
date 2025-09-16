@@ -1,0 +1,17 @@
+.App {
+  width: 100%;           /* occupy full width sa screen */
+  max-width: 600px;      /* limit width kung dako ang screen (desktop) */
+  margin:center;          /* para center siya kung wide ang screen */
+  background: #fff;
+  min-height: 200vh;     /* tibuok taas sa screen */
+  border: 1px solid #ddd; /* optional ra, mura og phone outline */
+  box-sizing: border-box;
+}
+
+/* Para sa very small phones (320px screens) */
+@media (max-width: 600px) {
+  .App {
+    max-width: 100%;   /* mo-full width gyud sa phone */
+    border: none;      /* optional, pwede tangtangon ang border sa phone */
+  }
+}
